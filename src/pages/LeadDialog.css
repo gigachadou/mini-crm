@@ -1,0 +1,92 @@
+dialog {
+    padding: 20px 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 300px;
+    font-family: Arial, sans-serif;
+}
+
+h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.form__div {
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+label {
+    font-size: 14px;
+    color: #333;
+}
+
+input {
+    padding: 6px 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #666;
+}
+
+.dialog__btnContainer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.dialog__btnContainer button {
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.dialog__btnContainer button[type="button"] {
+    border: 1px solid #ccc;
+    background: #fff;
+    color: #333;
+}
+
+.dialog__btnContainer button[type="button"]:hover {
+    background: #f2f2f2;
+}
+
+.dialog__btnContainer button[type="submit"] {
+    border: none;
+    background: #333;
+    color: #fff;
+}
+
+.dialog__btnContainer button[type="submit"]:hover {
+    background: #000;
+}
+
+.load__spinner {
+    width: 50px;
+    height: 50px;
+    border: 6px solid #ddd;
+    border-top: 6px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

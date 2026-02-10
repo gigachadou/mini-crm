@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "email": "axmedovaasir@gmail.com",
+      "password": "$2a$10$impLuKEMcsauBpLGN0LV5uQ4OKh2xHWClu7Z1Zl47AkcaC8Sy889q",
+      "name": "Akobir Mardonov",
+      "role": "user",
+      "id": "1762767824712"
+    },
+    {
+      "email": "axmedovaasira@gmail.com",
+      "password": "$2a$10$qSgtPW/Y9ozUVWcLRGyDs.99t3edZ.BGu0rbghMG1A32mW6r/M8r6",
+      "name": "Akobir Mardonov",
+      "role": "user",
+      "id": "1762770221237"
+    },
+    {
+      "email": "axm@gmail.com",
+      "password": "$2a$10$5fQpgh4higkUqZzpwEH/pePH3OsBXclZcSH/z.35bnAho3pDgEIHK",
+      "name": "Akobir Mardonov",
+      "role": "user",
+      "id": "1762770252074"
+    },
+    {
+      "email": "axme@gmail.com",
+      "password": "$2a$10$Tnn47Ty8jiB/WR4qIRqxteunw04aL/ZAWFre2nbH/GpXC1DwNXoNm",
+      "name": "Akobir Mardonov",
+      "role": "user",
+      "id": "1762773607234"
+    },
+    {
+      "email": "ax223424323a@gmail.com",
+      "password": "$2a$10$LFh6e6qX57gsRVPaqo5Wy.HWnB3MoTTmcU09O8dmRmHACOkgTQG/i",
+      "name": "Akobir Mardonov",
+      "role": "user",
+      "id": "1762773900658"
+    },
+    {
+      "email": "asadas@gmail.com",
+      "password": "$2a$10$NJYq3VVyvVXUyW41rRdQUuKFkodprWgdMRrC0Qd5Qn.rPbmiantUS",
+      "name": "Akobir Mardonov",
+      "role": "admin",
+      "id": "1762775333115"
+    }
+  ],
+  "leads": [
+    {
+      "id": "1761904470132",
+      "name": "Pavel",
+      "phone": "+998 93 716 75 81",
+      "course": "PHP",
+      "status": "Ongoing",
+      "userId": "1762767824712"
+    },
+    {
+      "id": "1761910344666",
+      "name": "Mark",
+      "phone": "1111",
+      "course": "Web-Development",
+      "status": "Ongoing",
+      "userId": "1762767824712"
+    },
+    {
+      "id": "1762008083046",
+      "name": "Pavel",
+      "phone": "123-456-7890",
+      "course": "Design",
+      "status": "Finished",
+      "userId": "1762770221237"
+    },
+    {
+      "id": "1762098484038",
+      "name": "Nicola",
+      "phone": "+998 93 716 75 81",
+      "course": "Python",
+      "status": "Ongoing",
+      "userId": "1762770221237"
+    },
+    {
+      "id": "1762102869595",
+      "name": "Akobir Mardonov",
+      "phone": "+998 93 716 75 81",
+      "course": "Design",
+      "status": "Ongoing",
+      "userId": "1762770221237"
+    }
+  ],
+  "isDark": {
+    "isDark": true
+  },
+  "courses": [
+    {
+      "title": "Test1",
+      "mentor": "Albert",
+      "fee": "32",
+      "id": "1763976041411",
+      "userId": "1762770221237"
+    },
+    {
+      "title": "Test2",
+      "mentor": "Ted",
+      "fee": "120",
+      "id": "1763976059993",
+      "userId": "1762767824712"
+    }
+  ]
+}

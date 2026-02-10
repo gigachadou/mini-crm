@@ -1,0 +1,11 @@
+.main {
+    width: 80%;
+    min-height: 300px;
+    padding: 10px;
+    border: 1px solid black;
+    border-top: 0;
+}
+
+.content {
+    display: flex;
+}

@@ -1,0 +1,25 @@
+aside {
+    width: 20%;
+    border: 1px solid black;
+    border-right: 0;
+    border-top: 0;
+}
+
+aside button {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    background-color: #fff;
+    font-size: medium;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+aside :first-child {
+    margin-top: 15px;
+}
+
+aside button:hover {
+    border: 1px solid blue;
+}
